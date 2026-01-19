@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Nasi Goreng Spesial",
+    "price": 15000,
+    "category": "Makanan",
+    "image": ""
+  },
+  {
+    "id": 2,
+    "name": "Mie Ayam",
+    "price": 12000,
+    "category": "Makanan",
+    "image": ""
+  },
+  {
+    "id": 3,
+    "name": "Es Teh Manis",
+    "price": 3000,
+    "category": "Minuman",
+    "image": ""
+  },
+  {
+    "id": 4,
+    "name": "Kopi Hitam",
+    "price": 5000,
+    "category": "Minuman",
+    "image": ""
+  },
+  {
+    "id": 5,
+    "name": "Pisang Goreng",
+    "price": 5000,
+    "category": "Snack",
+    "image": ""
+  },
+  {
+    "id": 6,
+    "name": "Tahu Goreng",
+    "price": 4000,
+    "category": "Snack",
+    "image": ""
+  }
+]
